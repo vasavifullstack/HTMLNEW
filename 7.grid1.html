@@ -1,0 +1,119 @@
+
+<!DOCTYPE>
+<html>
+<title>HTML Pages</title>
+
+<head>
+    <style>
+        .Header {
+            background-color: black;
+            color: white;
+            padding=50px;
+            text-align: center;
+
+        }
+
+        nav ul {
+            list-style: none;
+
+        }
+
+        ul li {
+            display: inline;
+            margin: 10px;
+        }
+
+        .sidebar-left {
+            background-color: grey;
+            padding: 10px;
+        }
+
+        .maincontent {
+            background-color: pink;
+            padding: 10px;
+        }
+
+        .sidebar-right {
+            background-color: lightblue;
+        }
+
+        .footer {
+            background-color: lightgreen;
+            color: white;
+            text-align: center;
+        }
+        .grid-box{
+            display:grid;
+            grid-templete-coloumns:1fr 2fr 3fr;
+            gap:10px;
+        }
+    </style>
+
+<body>
+
+    <div class="Header">
+        <h>Welcome to HTML COURSE</h>
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About us</a></li>
+                <li><a href="">Course</a></li>
+                <li><a href="">Careers</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="grid-box">
+        <div class="box">
+            <div class="sidebar-left">
+                <aside>
+                    <h1>Related links</h1>
+                    <ul>
+                        <li><a href="">Basics of HTML</a></li>
+                        <li><a href="">Main Concepts</a></li>
+                    </ul>
+                </aside>
+            </div>
+        </div>
+        <div class="maincontent">
+            <main>
+                <section>
+                    <h2>About Us</h2>
+                    <p>we are a creative and passionate team dedicated to building innovative solutions that transform
+                        businesses and enhance user experience.
+                    <p>With a Strong foundation in web development,design and digital strategy,we collaborate with
+                        clients
+                        to deliver customized results that drive success.
+                    </p>
+                    <h3>Services</h3>
+                    <p>We specialize in web development and grapic design,creating visually appealing and functional
+                        websites</p>
+                    <h4>Web Applications </h4>
+                    <p>A web application is a software program that runs on a web server and is accessed via a web browser. It allows users to interact with and use the application's functionality through their browser, without needing to install it on their device.</p>
+                </section>
+            </main>
+        </div>
+        <div class="sidebar-right">
+            <aside>
+
+                
+                <h1>Images</h1>
+                <figure>
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJoAAACUCAMAAABcK8BVAAAAzFBMVEXmShn///9uKxr///3t7e3w8PD7+/v09PT39/flPwCQZWD8+/jmRQ1oHQD88e9pIASihIReAABRAADoaU7UychYAACvkY5mGADyraFsJhF3QDjo4eB6QTVlEgBsKBVwMCfHtLGee3XreWW7pKHwpJVxOznpXzXnUCHoVyt+S0FtMS5jBgB9PinPwL/lMADqZj10NSX1w7vthm3pblj63df2497u+vyBRjTrkIDp0c7umormYUTrw73wtazmWjzmUC/tiHiGVVCQYVV4Mxij9V4yAAAPiElEQVR4nO2cbUPquBKAG2jaRgvIEQUW4SiwbbkigtAiCOLZ/f//6SbpezoJBdmz98OdPVsRKnlIMpPJZBgNIYR1PbwaCJm6biFk6bqJkKHrmF/1/E31zfiTaDJxxSeI+77pmWb8TobQXHg1M43q4VVLWjVLoeHA3y4JsaVkmltg08js431TBg3n0AzDMLHOr9jiV9MwrPiK+VWPb0L67nam4pKwaTYh3t43Tfp+Bs43l20Ux1d6E9Z0zh1eMe+y7GdA8TX8oJ3b2REuGRulm3ljP30/sFEj26gUzSjcWx+7xzpMyUa7zn7rYRNlmitOITNFw7xLaY8Wu9fkHRteLXPslukxJRuddeTdD/hwWZIxTRvVwnlpKNSATVtj/wn3mOuAFFI2qq9bjAWDIGho1Kh23HhgPVjI5pjreKeyaVQhqkeNR4oG6kB0l6m/2zIz5lEyD4aWs9lk6Kt6LTYeRzXU3GkyMNdzXyW9pgG2NxUy61hlNBQnaCagocG7VC093mdyAgWbRpa+MIUwpKEMnaoJvSu+sl5jaoLQxpUvSQ6dafBolmGb7bONWmGjOmvU0BlTqKHUPCNm7sUbcdDRpAbDcz2ZDiRoylfJVxVBjWKue3Q1UK2hveFM/s6U6giZpu43jXyuLMgs6FLjkehA/VY+mJ7nOkewSrAdNoHELCg1FG8OCjLH0y7AZpN91KiVp1NqKNopFkw6++m/Y6NZgk2jVgTL1tAQrWgA90oyxlaO7Bgb2QZYQDNCptBfw6K/Zi4UCqDRkXSUViOPpmazt5YFOYkSDTX2xWlGUnFt4nqktKj7zSFfAQbVANRQ2mfC2xH7vRPJnv7b7zul5Y3YUjbPobbR3pogWuLvWokbZS5scRjI7Yp6C+fJte9J2ahhpFODjPP+mh76a0XjEey4B5Rlsw9ngzGhBlLCxmy2x/UU1FARbXUIdTPDRhb0w4/uqYxG9/xneRnRN667EJvLRjNuwCx6HkwdTe59h1er9xlbjYTNvq0j9LPZbnen/Ual222fIs1fGO43lyt6pOlkhxhHSBNeC2oQDFPljNns4TXqPVcqlfV8UFkPKqdJ/4qNqVdgo4NpJwuKfagbRzTUes+ajYiNo/VpK4N1ZT7vniIDzgb3G3Oq0jmzrItobBwtK74ai7xBy6N1//hjMvnjJJnzfvvF+q0YjMjZbfLOhzSlyasB9sEVPUa76yHjNEFP7UrSbx/imwsGaqHaIuPhMbTqaYKe+tF8M8B+y7Vy8PNorPvYP4tejTH8t99Ho2xm3G/S7QRZBiENv1pZNcA+vKa7zhtFozP6DLSbfqKnVqgLjuO8vsLOwWwv1VB4OLVXl/XadP4ttIjtkxuy11c4YnPws2ihQvAB7cBkjsMHdLo+B+2+n7FvbEzpx6e+3ivsIZM3IzEWZkYN6pJJ6njfQBs1s7aXr1nU3XMl3abNdhakoV8wGp0c9tvZaL0MWmRDhp7myNDsDz1FSxbQldRxefXORqtavxoZtme+Zrneq2RA6ZDuk0U9VQOJDmhsYrydqwZV1GpXxH7zpSrK2IoaupJvBpzQeJxj15giNPNs1L16c+T7RLqNEcLM6FYVcnwrmFw2BRSSZRsNsh33/IjQVtXWwc+HmfFOdXdxNUAvVyp50jPdi1q/ms1+jQlFa48Qkiw6Ubd18hqK31R3A2iP/YZcavPcyKNq7/H+hsrTPIsmUTvbrefCzBtopnnxlIDQat2BVLpzYVJGewTroZvtNQnbrBNkwswBZNNcx40UCUL7UyUTHdQXnEeTsNmfRhopwj50k+s5UcQF8DyO7KFgbRXRJGzMcUvQgNWTui7UR5D12nlSQIPZyJcRB7GoH1XQT+q2vyaO1T+HJmHz40gRKvppdi7qDqGdsENWoYFshMXHuYaighLQOZaNugNouFdadCUaxGa7QRRmDg7ieHoe7bb0byANfSgr8xFSooFsKzMMYu2ETqO7/Xz8GLRrcrOWk0rl/ggawEbGZqih4p3UY8mfikFoz7VS0p12b46hFdnsYY9raG+ZG0/aZ54j3llAaz2Vlsfkj2RowHm9zzQU+zkydlanCYcop5vc8hoKs80WDM3c50wHO6kQ/bx/0K5J2MiQBbFQ3umgXI54iPIb0ES2WcA0NDOePLTqiFPtNwxogY0uCBrKRGDsV7YMFJ1KQA16rdLSO6qhABvZYy3IWDUeiYMsIGA8shslSAbddYUHCdtH7RrERrZ0s7dNPBRHdoh4OtpgvqYyPw0ty0ab1HC8gLo8UF4arRlGamtwALcxrbWnjQaP5R43uQCb/VHX6rHBpappS/Zg0FwblZaX8mhZNl/zHTvuNU928PRbNFRgIxttld4GkZEZIWS2vKxd2/I3VesC2WsZBQWO4GZvCya76kXRVvxNJakQEQTpaMAZXqbPFvGYXBItng2+q2Aj75ok3he+PE7eJkb7lhhRr8UfdwE3y9nsoaba5B9WKIkg/OpWKg1lNKGEMIs3iR6PquhaEmhhbPan9i5Ho7YF6T9rUbSAmc+uNJYgfyUrmfeoNV8QGkoiLS7/XxKL5Gi3ddT7eeqRVFmpPcrRQlnKX/230RRxtX8brbhx/z/a/9H+GbT/YTWgr8rOMgS0MEyQfViIIbBLfFP83PlozOTKAr55NHZeHf4yeKAPqZOdP8umd/KfD/ymwU/+y3fQ+EIlCapm0QYPLV3vRWfCj/ThpP+k52TUn/TYzxbLbag8v/AnHwaDh5dWa9Q/Gc3TFIFyAY26HTpvlTaLkPmrf5P3Kx6fJ+xACZm825qhz/Iw6D5ghELcU9DsWy0KK0BsKrRqilaN3HGKxv0544ku440Jd+0Mhqafg0betF0U8YC2n2q0xgPzbTgO93ImjRANsdF7Hn0Xbatt5IHyI2jdAUsxeWY4/2mwh12KhnpV1JoPKn36sIVORHMzgaDZXvPTF05FYw/XIRq/iaO9WOj6z5Dy/kQ0uhNOt+izneany4HIBqDdPTO5i9EG63lNQBu1ELqqNZ6qyHw6Fc3LRILISqtnXhZjVyJa1Ro9Mhn1IrT5vNBr97TFx2btnuKciObmdsJuT0NZDzzPVkRLNjFVhsbiGvOGiEb1Vm+yqfZ0Epr76mTJ7CVFy22p3JPQKNv8TkSbGMiYtOn26eoUNNtzvWw0lHzpGs6H5nOB7wLa9UsoOh3Qvwbz9byINvpBLez9FVXV+U15NMrl5NHG7LQlfwrkKtCQ/qPJ5AdTg78qlek6ymLIoVE9eKTNtponoLEU5HzK2AJpunjW4qrQMsbjryl/pYDWfKI9hlk6QGk01ynkk8/qLMy8lR0wqNEm8zWMRpcoNisn/bJoLPlPiB/bBx5m3onnem4pNKoGINrzT64v1802R6N/yNCa8fHLoIDmOsVcd5ZSQdH8QmDZPYLWbnE1qMBoNXa8wmDCXhswf6T3dBPJw0BAY3FaTQzUkl2YzVzcwLtKtMHf6UIFoPHgLbpvt6MB5QfxUYgJVaM/S9HChGbBoh58ns1sAnEsF0bDPNOl+zf31xI0hGI0naF1f7Hk36tu+yby1/SsV1dEozZNVALyjsJTZB9wTdwiWgtj5uVSO9t9oQ8nYRtN+rQeog0mPWze96nXgXHrYVB7MrHO0Ho48YSxLqDxM5RCHg/ZozCbOYA2fK64N+g27+5Yp1G9XPfpw7gJ+vTdIL2lHz7VpE+1w1fos+yeSOI/C9HYaEJebD3KZg72UAKKC2726BLQpat6wRScLhzNYwtBoWmyRHEmlg+Q0b8B0OZrtgJcRBjaG/wVsdkKxdnMpiSjqIBG18z5w/oSfZagAWy2U0+zmRegj17sNZ6e3pW2djLaEDzdIWOcZmJVCzkLMBpdmy7UZ3GvgaO1wWk2s9GBFAGca5ciC9GgicSSmjPZzHUohA+gDS6inAkauNmbbfK5klCM/t+JFNnLfDaz5R+UaJfrrOTNpGgLK5/NHADnB/btNdJ/tmu16XQ9nbK3a5TLO5EJPzegb7aedmu1Z/jcwP4oZjMDI+qtqKd1c3PPEh2fqAK0E9fmTGG25+omfMcRAk9bqLkVs5ktYLaRbeoxRNnM3xLroTufjtLfgbRWsgSymXVgkZ916tHm7txEa+Fkb7CeJid7hphmxWWFi983ABd5shzvF/vOgueADy6BtmbnoXsqY8iokS+waEYAfb+XVbv4xvcNwF5DY7pRgWuCkLoBFs3YAfdqLHP+G+npAlo41zqO7KsQnUDyjSDJ2WiYnl65zClyiCYhG4JFM9i1mJkYiltMTz8bjWcswMOjzXwLLJrBrisY7XdkYoXDCRfN4F/4hU/iM2jfElOJRoZm+p09oGhG9strhZTh5mP5/CtIXuhqIM2ct+0eVn4l3/9M46csoTmHVnl+bp4rjf7fNb7NkmXO27sjRTMyJpqFvMKsngSNeg3nuhvraRi+kWXOk3FwtGhGtJdn6enxpsIe1unGfXA+25wHMDkaczi2xQMB8haUKJrBQyA85Btvd2zHR+j+Ryh3P06Wu+dm+67Z5I+vaFOpL5RkEFHXsETRjIAtbjyAmX6mLYuZXV9AqiwpphDYJh/1UkUzrPqS8MT5zHaHeVGXknrOsPPgirYJyhXNwPrStYVkNvLu1y8i/t4VA7S2uxJLekiLZpi9ohNC7I/bs2RI/8sIUCOK7E4ommH5wNfk7Izkf1OJ5xLbydxdfFttZ1RLFs2wWFzLV39vuGSZER6ndZRlM2yyQmBlNWlZG9xbXoCNVwtSFgyyDztp7RhRQ+PSGmZ1qao2crSCCJdi1F0Q8tlDUjSgaEbUsboita0cG8vadl9VZKzGU7HIGVA0Q6gXpCqgxNnUYC4cp82SfSlLwymr1q2IsuPU/eawA05X/gHsWQeDZdVkRTN4zQozqlxhyb5vXoKNp0YrNIB8roJco0eLZgif4XqsLKMnZXOBry3kwGdfvaxZKFfWRihP5Ss1VcLm8tGU9xlx9oF+DC1fNIN/Nz9zpT8CvFV1HMzmyHPdNdZlQ99QNloomgGVhmOfxP9QlHqSscnHkxx2WFwdITVQoKVOgL5QVIgD2Vyp0SCzTj0oVVcyUzQjqlYBXQ19LIeD+w2eaMT+8nmBDmmj4fNC0QxledVgs5XWSSyzZoVg5GslNneuhmYqv2Ld32qSOVeKzSb2cIPSgqhH0UAdMQW9ja6o3rmFv8FQYj2dfW5XgcoaiI2WLa8aF4yo74bKarmyDpu97v10hisW7jMqvyY3BX5neEKlVR49vB2zKYYFtGPGozB0fEWzopU1c01vCrC/X0K+NAhmf4w3daR6P/ZUoVHL+i+1WZs3QA8LZgAAAABJRU5ErkJggg==">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+                <figcaption>HTML LOGO</figcaption>
+            </figure>
+            </aside>
+        </div>
+        <div class="footer">
+            <footer>
+                <P>2024 HTML Learners Technologies</P>
+                <P>contact us info@gmail.com
+                    
+                </P>
+            </footer>
+        </div>
+    </div>
+
+
+
+</html>
